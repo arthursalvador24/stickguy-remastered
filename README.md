@@ -58,6 +58,7 @@ instead), API keys, and the upstream kit's study material taken from other creat
 
 ## Licence
 
-MIT (see `LICENSE`). The vendored kit keeps its own MIT licence and notices (`kit/LICENSE`,
-`kit/THIRD_PARTY_NOTICES.md`); see `THIRD_PARTY_NOTICES.md`. Videos made with it should carry an AI disclosure
-(the finish step adds one).
+stickguy-remastered is MIT, Copyright (c) 2026 arthursalvador24 (see `LICENSE`). The engine kit it is built on,
+vendored in `kit/` and copied into parts of `examples/p99/web/`, stays under its original author's MIT notice
+(`kit/LICENSE`, `kit/THIRD_PARTY_NOTICES.md`), which the MIT licence requires to travel with every copy; see
+`THIRD_PARTY_NOTICES.md`. Videos made with it should carry an AI disclosure (the finish step adds one).

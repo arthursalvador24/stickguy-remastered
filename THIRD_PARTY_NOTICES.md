@@ -7,9 +7,12 @@
   is affiliated with or endorsed by the channel it studied. Left out of the vendored copy: the kit's `reference/`
   folder and `characters/sheets/faces_vs_ricks.jpg` (frame sheets, a transcript and data taken from other creators'
   videos). The kit's docs still mention those files.
-- **Our layer** (`scripts/`, `reference/`, `templates/`, `examples/`, `sounds/`, `setup.sh`) builds on the kit and
-  is MIT as well (`LICENSE`). `scripts/rick_plus.js` and `scripts/build_toon_plus.py` patch a copy of the kit's
-  `characters/rick.js` at build time; the kit's file is never edited.
+- **stickguy-remastered** (`SKILL.md`, `scripts/`, `reference/`, `templates/`, `examples/`, `sounds/`,
+  `setup.sh`): MIT, Copyright (c) 2026 arthursalvador24 (`LICENSE`). It builds on the kit: `scripts/rick_plus.js`
+  and `scripts/build_toon_plus.py` patch a copy of the kit's `characters/rick.js` at build time (the kit's file is
+  never edited), and `examples/p99/web/` carries copies of the kit's engine files (`motion.js`, `paint.js`,
+  `toonbase.js`, the base of `main.js`), which remain under the kit's notice: MIT License, Copyright (c) 2026
+  @caesarscales (`kit/LICENSE`).
 - **Sound:** no audio is included. `sounds/fetch_sounds.py` downloads the files in `sounds/manifest.tsv` from Mixkit
   (Mixkit Stock Music Free License, Mixkit Sound Effects Free License: free to use in videos, not to redistribute as
   files).
