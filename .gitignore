@@ -1,0 +1,15 @@
+.env
+*.env
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+frames/
+frames_*/
+stills/
+out/
+*.mp4
+*.mp3
+*.wav
+*.npz
+*.part

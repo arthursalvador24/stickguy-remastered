@@ -1,0 +1,8 @@
+# The kit's Python environment (Python 3.13). setup.sh installs these into $STICKGUY_KIT/.venv.
+numpy
+scipy
+pillow
+opencv-python
+soundfile
+pyloudnorm
+faster-whisper
